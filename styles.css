@@ -218,6 +218,14 @@ a {
     gap: var(--spacing-md);
 }
 
+.offer-grid > .offer-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+.offer-grid > .offer-card:last-child:nth-child(odd) .offer-figure {
+    max-width: 360px;
+}
+
 .offer-card {
     background: var(--color-light);
     border-radius: 12px;
