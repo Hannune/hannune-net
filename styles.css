@@ -8,6 +8,8 @@
     --color-accent: #7A8270;
     --color-hover: #5A6250;
     --color-white: #ffffff;
+    --color-pop: #B84A00;
+    --color-pop-hover: #9A3E00;
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 2rem;
@@ -94,8 +96,8 @@ a {
 }
 
 .header-cta {
-    background: var(--color-dark);
-    color: var(--color-light) !important;
+    background: var(--color-pop);
+    color: var(--color-white) !important;
     padding: 0.5rem 1.1rem;
     border-radius: 999px;
     opacity: 1 !important;
@@ -103,7 +105,7 @@ a {
 }
 
 .header-cta:hover {
-    background: var(--color-hover);
+    background: var(--color-pop-hover);
 }
 
 /* ── 첫 화면 ───────────────────────────────── */
@@ -145,12 +147,12 @@ a {
 }
 
 .btn-primary {
-    background: var(--color-dark);
-    color: var(--color-light);
+    background: var(--color-pop);
+    color: var(--color-white);
 }
 
 .btn-primary:hover {
-    background: var(--color-hover);
+    background: var(--color-pop-hover);
     transform: translateY(-2px);
 }
 
@@ -380,8 +382,8 @@ a {
     padding: 0.85rem 1.8rem;
     border: none;
     border-radius: 999px;
-    background: var(--color-dark);
-    color: var(--color-light);
+    background: var(--color-pop);
+    color: var(--color-white);
     font: inherit;
     font-weight: 600;
     cursor: pointer;
@@ -389,7 +391,7 @@ a {
 }
 
 .contact-form button:hover:not(:disabled) {
-    background: var(--color-hover);
+    background: var(--color-pop-hover);
 }
 
 .contact-form button:disabled {
