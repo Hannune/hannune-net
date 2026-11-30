@@ -521,8 +521,10 @@ a {
 
 .hero-figure figcaption {
     margin-top: var(--spacing-sm);
-    font-size: 0.9rem;
-    opacity: 0.72;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    opacity: 1;
     max-width: 56ch;
 }
 
@@ -530,6 +532,12 @@ a {
     fill: var(--color-white);
     stroke: rgba(51, 58, 47, 0.16);
     stroke-width: 1;
+}
+
+/* 뒤에 겹친 시트는 테두리를 더 진하게 해 쌓인 느낌을 분명히 보여 준다 */
+.dp-page-back {
+    stroke: rgba(51, 58, 47, 0.4);
+    stroke-width: 1.3;
 }
 
 .dp-title { fill: rgba(51, 58, 47, 0.42); }
@@ -545,16 +553,11 @@ a {
     stroke-width: 1;
 }
 
-.dp-num {
-    fill: rgba(51, 58, 47, 0.5);
-    font-size: 11px;
-    font-weight: 600;
-}
-
 .dp-tag {
     fill: var(--color-dark);
-    font-size: 12px;
-    opacity: 0.6;
+    font-size: 32px;
+    font-weight: 700;
+    opacity: 0.7;
 }
 
 /* 같은 줄끼리 이어진다는 것을 보여 주는 가는 선 */
@@ -604,15 +607,15 @@ a {
 
 .dp-proc-text {
     fill: var(--color-dark);
-    font-size: 22px;
+    font-size: 40px;
     font-weight: 700;
     opacity: 0.72;
 }
 
 .dp-out-label {
     fill: var(--color-dark);
-    font-size: 11px;
-    font-weight: 600;
+    font-size: 30px;
+    font-weight: 700;
     opacity: 0.75;
 }
 
@@ -707,8 +710,9 @@ a {
    그림 속 글자는 그림 좌표계를 따르므로 여기서 키워 주면 비율이 맞는다. */
 @media (max-width: 680px) {
     .hero-figure { margin-top: var(--spacing-md); }
-    .dp-tag { font-size: 20px; }
-    .dp-num { font-size: 17px; }
+    .dp-tag { font-size: 38px; }
+    .dp-out-label { font-size: 38px; }
+    .dp-proc-text { font-size: 46px; }
     .of-tag { font-size: 15px; }
 }
 
@@ -777,7 +781,7 @@ body { background: var(--color-light); }
     border: 1px solid var(--card-border);
     border-radius: var(--radius-figure);
 }
-.hero-figure figcaption { margin-top: 1rem; opacity: 0.76; }
+.hero-figure figcaption { margin-top: 1rem; opacity: 1; }
 .facts { grid-column: 1 / -1; gap: 1rem; margin-top: clamp(2rem, 4vw, 3.5rem); padding: 0; border: 0; }
 .facts > div { min-width: 0; padding: 1.3rem 1.45rem; background: var(--card-tint); border: 1px solid var(--card-border); border-radius: var(--radius-fact); }
 .fact-value { line-height: 1.3; }
