@@ -13,7 +13,7 @@ const PROBLEMS = [
 ];
 const I18N = {
   ko:{
-    title:'사전 사전정렬 결과 데모', problem:'문제', case_:'사례', method:'탐색 방식', speed:'속도',
+    title:'사전정렬 결과 데모', problem:'문제', case_:'사례', method:'탐색 방식', speed:'속도',
     container:'컨테이너 터미널 (8열 x 5단)', stockyard:'철강 적치장',
     astar:'학습된 가치망 A* 탐색', beam:'빔 탐색',
     play:'재생', pause:'정지', ok:'정상 위치', bad:'잘못 쌓임(아래에 더 먼저 나갈 블록이 있음)',
