@@ -582,6 +582,40 @@ a {
     stroke-linejoin: round;
 }
 
+.dp-proc {
+    fill: rgba(122, 130, 112, 0.1);
+    stroke: rgba(51, 58, 47, 0.28);
+    stroke-width: 1.5;
+}
+
+.dp-chev {
+    fill: none;
+    stroke: rgba(51, 58, 47, 0.45);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.dp-arrow {
+    fill: none;
+    stroke: rgba(51, 58, 47, 0.3);
+    stroke-width: 1.5;
+}
+
+.dp-proc-text {
+    fill: var(--color-dark);
+    font-size: 22px;
+    font-weight: 700;
+    opacity: 0.72;
+}
+
+.dp-out-label {
+    fill: var(--color-dark);
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.75;
+}
+
 /* 서비스 카드 위의 띠 그림 */
 .offer-figure {
     display: block;
